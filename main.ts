@@ -1,1 +1,1 @@
-let i='';process.stdin.setEncoding('utf8');process.stdin.on('data',c=>i+=c);process.stdin.on('end',()=>{const l=i.split('\n');if(l.length>1&&l[l.length-1]==='')l.pop();process.stdout.write(l.map(x=>x.replace(/(.)(.)/gu,'$2$1')).join('\n')+'\n')})
+const i=require('fs').readFileSync(0,'utf8');console.log(i.replace(/\n$/,'').split('\n').map(x=>x.replace(/(.)(.)/gu,'$2$1')).join('\n'))
