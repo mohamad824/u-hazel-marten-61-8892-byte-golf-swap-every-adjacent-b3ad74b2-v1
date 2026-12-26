@@ -1,1 +1,1 @@
-let i='';process.stdin.setEncoding('utf8');process.stdin.on('data',c=>i+=c);process.stdin.on('end',()=>{let L=i.split('\n');i.endsWith('\n')&&L.pop();process.stdout.write(L.map(x=>x.replace(/(.)(.)/gu,'$2$1')).join('\n')+'\n')})
+let i='';process.stdin.setEncoding('utf8');process.stdin.on('data',c=>i+=c);process.stdin.on('end',()=>{i=i.replace(/(.)(.)/gu,'$2$1');process.stdout.write(i.endsWith('\n')?i:i+'\n')})
